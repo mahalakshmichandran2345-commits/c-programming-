@@ -1,26 +1,56 @@
-#include <stdio.h>
+Discount Calculator in C
 
-int main()
-{
-    float amount, discount, finalAmount;
+📌 Project Description
 
-    printf("Enter purchase amount: ");
-    scanf("%f", &amount);
+This is a simple Discount Calculator program developed using C programming. It calculates the discount percentage based on the purchase amount and displays the discount amount and final payable amount.
 
-    if (amount >= 5000)
-        discount = 20;
-    else if (amount >= 3000)
-        discount = 15;
-    else if (amount >= 1000)
-        discount = 10;
-    else
-        discount = 5;
+⚙️ Features
 
-    finalAmount = amount - (amount * discount / 100);
+- Accepts purchase amount from the user.
+- Calculates discount based on purchase amount.
+- Uses "if-else if-else" conditional statements.
+- Displays discount percentage.
+- Calculates and displays the final amount.
 
-    printf("Discount Percentage = %.2f%%\n", discount);
-    printf("Discount Amount = %.2f\n", amount * discount / 100);
-    printf("Final Amount = %.2f\n", finalAmount);
+💰 Discount Criteria
 
-    return 0;
-}
+Purchase Amount| Discount
+₹5000 and above| 20%
+₹3000 – ₹4999| 15%
+₹1000 – ₹2999| 10%
+Below ₹1000| 5%
+
+🛠️ Technologies Used
+
+- C Programming
+- Conditional Statements ("if-else")
+- Standard Input/Output ("stdio.h")
+
+▶️ Sample Output
+
+Enter purchase amount: 5000
+Discount Percentage = 20.00%
+Discount Amount = 1000.00
+Final Amount = 4000.00
+
+🚀 How to Run
+
+1. Clone or download this repository.
+2. Open the C file in VS Code.
+3. Compile the program:
+
+gcc discount.c -o discount
+
+4. Run the program:
+
+./discount
+
+🎯 Learning Outcome
+
+Through this project, I learned how to use conditional statements, perform arithmetic calculations, and accept user input in C programming.
+
+👩‍💻 Author
+
+Mahalakshmi C
+
+Department: CSE (Cybersecurity)
